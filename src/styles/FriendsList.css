@@ -1,0 +1,96 @@
+/* FriendList.css */
+
+.friends-list-container {
+  background-color: var(--bg-secondary);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.friends-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.friends-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background-color: var(--bg-primary);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: background-color 0.3s;
+}
+
+.search-container:hover {
+  background-color: var(--bg-secondary);
+}
+
+.search-icon {
+  color: var(--text-light);
+  margin-right: 12px;
+  font-size: 20px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--text-primary);
+  font-family: inherit;
+}
+
+.friends-count {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.friends-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Loading state */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  color: var(--text-light);
+  font-size: 16px;
+}
+
+/* Empty state message */
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .friends-list-container {
+    padding: 16px;
+  }
+
+  .friends-header {
+    padding-bottom: 12px;
+  }
+}
